@@ -1,8 +1,7 @@
 # flutter_scroll_kit Specification
 
-One pub.dev package of four composable Flutter scroll primitives
-extracted from [repentsinner/rove](https://github.com/repentsinner/rove)
-for external use. This file owns packaging, library layout, and
+One pub.dev package of four composable Flutter scroll primitives.
+This file owns packaging, library layout, and
 publication. Each primitive's internal design, API, and algorithms are
 governed by its own `SPEC.md` under `doc/<primitive>/`.
 
@@ -138,22 +137,17 @@ analysis and tests run on the pin only.
 
 *Status: complete*
 
-Implements §req:problem-statement. The extraction from rove is the
-mechanism by which the primitives become consumable by projects
-other than rove.
-
-The primitives lived as in-tree modules inside
-[repentsinner/rove](https://github.com/repentsinner/rove) from
-PR #119 (scroll widget package extraction) until the initial import
-to this repo. Pre-extraction history remains in rove; this repo
-carries per-file history from the extraction onward.
+Implements §req:problem-statement. The primitives began as modules
+inside a desktop application. Extracting them into their own package
+makes them usable by other projects. This repository carries per-file
+history from the extraction onward.
 
 Before `flutter_scroll_kit` 0.1.0, the four primitives published as
 separate pub.dev packages under their own names. Those packages are
 discontinued on pub.dev, with `flutter_scroll_kit` as the suggested
 replacement.
 
-BSD 3-Clause, matching upstream rove.
+BSD 3-Clause.
 
 ## Publication Automation §spec:publication-automation
 
