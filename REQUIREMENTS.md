@@ -2,14 +2,12 @@
 
 ## Problem statement §req:problem-statement
 
-Flutter application projects — starting with
-[repentsinner/rove](https://github.com/repentsinner/rove) — reuse
-scroll primitives that accumulated inside rove's in-tree modules:
-line-snapping scroll physics, sticky hierarchical headers, fixed-
-height line virtualization, and REPL-style scrollback with sticky
-input headers. A consumer that wants any one of these primitives
-without the rest can only fork rove or depend on it as a git
-source, which pulls in unrelated application code and resists
+Flutter applications that show code, logs, or consoles need the same
+scroll primitives: line-snapping scroll physics, sticky hierarchical
+headers, fixed-height line virtualization, and REPL-style scrollback
+with sticky input headers. When those primitives live inside one
+application, another project can only fork that application or depend
+on it as a git source, which pulls in unrelated code and resists
 independent versioning.
 
 Community packages in this space are either heavier than needed
@@ -27,8 +25,8 @@ scroll infrastructure.
   app.
 - A fix in one primitive does not force consumers of the other
   three to upgrade or re-pin.
-- Rove's `swap-to-pub-dev-deps` workstream — migrating from git
-  source deps to pub.dev version deps — unblocks and closes.
+- An application that depended on the primitives as git sources can
+  replace them with one pub.dev version dependency.
 
 ## Packaging §req:packaging
 
